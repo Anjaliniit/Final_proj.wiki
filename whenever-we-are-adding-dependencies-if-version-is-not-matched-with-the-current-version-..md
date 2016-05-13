@@ -1,0 +1,2 @@
+we added ne wdependencies to aour pom.xml file but it gives error due to version chnage we removed thet dependency and once again run the project but it would not resolved then we have to delete the .m2 folder created in user location  like(
+yourdrive/user/username ).
